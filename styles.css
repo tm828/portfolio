@@ -157,21 +157,6 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 }
 .brand-name b { color: var(--gold); font-weight: 600; }
 
-.menubar-nav { display: flex; align-items: center; gap: 2px; min-width: 0; }
-.menubar-nav button {
-  appearance: none;
-  background: none;
-  border: 0;
-  border-radius: 6px;
-  padding: 6px 10px;
-  color: rgba(240, 233, 215, 0.72);
-  font-size: 12px;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  transition: color 0.15s, background 0.15s;
-}
-.menubar-nav button:hover { color: #fff8e7; background: rgba(255, 255, 255, 0.08); }
-
 .menubar-right {
   margin-left: auto;
   display: flex;
@@ -1079,7 +1064,6 @@ body.modal-open { overflow: hidden; }
   .sidebar { width: 220px; }
   .pane { padding: 20px 20px 30px; }
   .menubar { gap: 16px; }
-  .menubar-nav button { padding: 6px 8px; }
 }
 
 @media (max-width: 760px) {
@@ -1102,7 +1086,6 @@ body.modal-open { overflow: hidden; }
   .sidebar-toggle { display: inline-grid; }
   .titlebar-meta { display: none; }
   .search { flex-basis: 200px; }
-  .menubar-nav { display: none; }
 }
 
 @media (max-width: 720px) {

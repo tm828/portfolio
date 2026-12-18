@@ -70,7 +70,7 @@
 
   var FS = {
     id: 'root', type: 'folder', name: 'Portfolio', modified: '2026-12-16',
-    desc: 'Everything in one place — four live projects and a toolbox.',
+    desc: 'Everything in one place — four live projects.',
     children: [
       {
         id: 'projects', type: 'folder', name: 'Projects', modified: '2026-12-18',
@@ -81,30 +81,6 @@
           { id: 'atlas', type: 'app', app: 'atlas', name: 'ATLAS.app', size: '3.4 MB', modified: '2026-12-15' },
           { id: 'worlddominion', type: 'app', app: 'worlddominion', name: 'WORLD DOMINION.app', size: '4.2 MB', modified: '2026-12-18' }
         ]
-      },
-      {
-        id: 'skills', type: 'folder', name: 'Skills', modified: '2026-12-10',
-        desc: 'The tools I reach for when building.',
-        children: [{
-          id: 'toolbox', type: 'doc', name: 'toolbox.txt', size: '0.9 KB', modified: '2026-12-10',
-          doc: {
-            lines: [
-              '# TOOLBOX.TXT',
-              '──────────────────────────────────────',
-              '> Things I reach for when building.',
-              '',
-              'LANGUAGES   TypeScript · JavaScript · HTML · CSS',
-              'FRAMEWORK   React + Vite',
-              'CRAFT       Canvas games · pixel art · motion · accessible UI',
-              'REALTIME    WebRTC peer-to-peer rooms · local-first storage',
-              'SHIP        Cloudflare Pages · GitHub Pages',
-              '',
-              '──────────────────────────────────────',
-              '*Rule of thumb:* if it needs an account before the fun',
-              'starts, it probably needs a rethink.'
-            ]
-          }
-        }]
       }
     ]
   };
@@ -747,9 +723,6 @@
     });
   });
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (btn) {
-    btn.addEventListener('click', function () { navigate(btn.getAttribute('data-go')); });
-  });
   $('#brandHome').addEventListener('click', function (event) { event.preventDefault(); navigate('projects'); });
 
   els.btnSidebar.addEventListener('click', function () { setSidebar(!state.sidebarOpen); });
@@ -815,10 +788,8 @@
   setInterval(tick, 20000);
 
   var appCount = Object.keys(APPS).length;
-  var docCount = 0;
-  Object.keys(INDEX).forEach(function (id) { if (INDEX[id].type === 'doc') docCount++; });
   var liveCount = $('#liveCount');
   var driveNote = $('#driveNote');
   if (liveCount) liveCount.textContent = appCount + ' apps live';
-  if (driveNote) driveNote.textContent = '38% full · ' + appCount + ' apps, ' + docCount + ' doc' + (docCount === 1 ? '' : 's');
+  if (driveNote) driveNote.textContent = '38% full · ' + appCount + ' live apps';
 })();

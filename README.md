@@ -22,7 +22,7 @@ Open `index.html` in a browser. That's it.
 Everything lives in `app.js`:
 
 - `APPS` — project previews: title, tagline, description, tags, URL, size, colours and pixel icon.
-- `FS` — the file tree: the Projects folder, the Skills folder and its text document.
+- `FS` — the file tree: the Projects folder and its apps.
 
 Colours, type and spacing are CSS variables at the top of `styles.css`.
 
@@ -37,4 +37,4 @@ assets/fonts/       Fraunces + IBM Plex Mono (latin subsets)
 
 ## Deploying
 
-It is a static site, so any static host works. Since this repository is private, Cloudflare Pages (connect the repo) or `wrangler pages deploy .` is the easiest route.
+It is a static site, so any static host works. It is published with GitHub Pages from the `main` branch (root folder) at https://tm828.github.io/portfolio/.
