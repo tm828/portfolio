@@ -11,6 +11,7 @@ Built with plain HTML, CSS and JavaScript — no build step, no dependencies. Fo
 | GRIDLOCK | Daily maze challenge — three checkpoints, one exit | https://tm828.github.io/gridlock/#/ |
 | Gambit | Private peer-to-peer chess, or play the built-in engine | https://gam-bit.pages.dev/ |
 | ATLAS | Daily geography rarity game | https://atlas-4p6.pages.dev/ |
+| WORLD DOMINION | Browser-based grand strategy country simulator | https://worlddominion-game.pages.dev/ |
 
 ## Run locally
 
@@ -21,7 +22,7 @@ Open `index.html` in a browser. That's it.
 Everything lives in `app.js`:
 
 - `APPS` — project previews: title, tagline, description, tags, URL, size, colours and pixel icon.
-- `FS` — the file tree: folders, apps and text documents (About, Skills, Contact).
+- `FS` — the file tree: the Projects folder, the Skills folder and its text document.
 
 Colours, type and spacing are CSS variables at the top of `styles.css`.
 

@@ -51,50 +51,36 @@
       bg: '#17243c',
       accent: '#ff6b45',
       icon: '<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><rect width="16" height="16" fill="#17243c"/><rect x="2" y="2" width="1" height="1" fill="#31456b"/><rect x="13" y="3" width="1" height="1" fill="#31456b"/><rect x="12" y="13" width="1" height="1" fill="#31456b"/><rect x="2" y="12" width="1" height="1" fill="#31456b"/><path fill="#ff6b45" d="M7 2h2v3h1v1h3v2h-3v1h-1v3H7v-3H6v-1H3V6h3V5h1z"/><rect x="7" y="7" width="2" height="2" fill="#ffc94d"/></svg>'
+    },
+    worlddominion: {
+      title: 'WORLD DOMINION',
+      kicker: 'Web app · Live',
+      tagline: 'Every country. Every decision. One world to run.',
+      desc: 'A browser-based grand strategy country simulator. Take charge of a nation and steer its economy, politics and place in the world, with live maps and charts tracking how every decision ripples outward.',
+      tags: ['Grand strategy', 'Simulation', 'Country sim', 'Game'],
+      url: 'https://worlddominion-game.pages.dev/',
+      display: 'worlddominion-game.pages.dev',
+      size: '4.2 MB',
+      modified: '2026-12-18',
+      bg: '#070d16',
+      accent: '#6fd0a7',
+      icon: '<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><rect width="16" height="16" fill="#070d16"/><rect x="1" y="1" width="2" height="1" fill="#223e5e"/><rect x="13" y="14" width="2" height="1" fill="#223e5e"/><g fill="#123a5c"><rect x="6" y="2" width="4" height="1"/><rect x="4" y="3" width="7" height="1"/><rect x="3" y="4" width="9" height="1"/><rect x="3" y="5" width="9" height="1"/><rect x="2" y="6" width="11" height="1"/><rect x="2" y="7" width="11" height="1"/><rect x="2" y="8" width="11" height="1"/><rect x="2" y="9" width="11" height="1"/><rect x="3" y="10" width="9" height="1"/><rect x="3" y="11" width="9" height="1"/><rect x="4" y="12" width="7" height="1"/><rect x="6" y="13" width="4" height="1"/></g><g fill="#6fd0a7"><rect x="5" y="4" width="3" height="2"/><rect x="9" y="5" width="2" height="1"/><rect x="4" y="8" width="3" height="2"/><rect x="8" y="9" width="3" height="2"/><rect x="6" y="11" width="2" height="1"/></g><rect x="9" y="7" width="2" height="1" fill="#ffc94d"/></svg>'
     }
   };
 
-  /* ---------- File system ---------- */
-
   var FS = {
     id: 'root', type: 'folder', name: 'Portfolio', modified: '2026-12-16',
-    desc: 'Everything in one place — three live projects, a short readme and a way to say hello.',
+    desc: 'Everything in one place — four live projects and a toolbox.',
     children: [
       {
-        id: 'projects', type: 'folder', name: 'Projects', modified: '2026-12-15',
+        id: 'projects', type: 'folder', name: 'Projects', modified: '2026-12-18',
         desc: 'Live things I have built. Double-click an app to open its preview, or launch it straight away.',
         children: [
           { id: 'gridlock', type: 'app', app: 'gridlock', name: 'GRIDLOCK.app', size: '1.8 MB', modified: '2026-12-12' },
           { id: 'gambit', type: 'app', app: 'gambit', name: 'Gambit.app', size: '2.1 MB', modified: '2026-12-09' },
-          { id: 'atlas', type: 'app', app: 'atlas', name: 'ATLAS.app', size: '3.4 MB', modified: '2026-12-15' }
+          { id: 'atlas', type: 'app', app: 'atlas', name: 'ATLAS.app', size: '3.4 MB', modified: '2026-12-15' },
+          { id: 'worlddominion', type: 'app', app: 'worlddominion', name: 'WORLD DOMINION.app', size: '4.2 MB', modified: '2026-12-18' }
         ]
-      },
-      {
-        id: 'about', type: 'folder', name: 'About', modified: '2026-12-16',
-        desc: 'A short readme, in my own words.',
-        children: [{
-          id: 'readme', type: 'doc', name: 'readme.md', size: '1.2 KB', modified: '2026-12-16',
-          doc: {
-            lines: [
-              '# Small, sharp things for the web.',
-              '> This portfolio is a file explorer. It felt right.',
-              '',
-              'I like making games and tools that respect your time:',
-              'one clear idea, no sign-up wall, no clutter, no noise.',
-              '',
-              '*GRIDLOCK* is a daily maze you can finish with coffee.',
-              '*Gambit* is private chess with a friend, no account needed.',
-              '*ATLAS* is a geography game where the rare answers win.',
-              '',
-              'Everything here is live. Open the Projects folder,',
-              'double-click an app, and it will take you there.',
-              '',
-              '# Find me',
-              'GitHub  →  github.com/tm828'
-            ],
-            cta: { label: 'Open GitHub', href: 'https://github.com/tm828' }
-          }
-        }]
       },
       {
         id: 'skills', type: 'folder', name: 'Skills', modified: '2026-12-10',
@@ -117,30 +103,6 @@
               '*Rule of thumb:* if it needs an account before the fun',
               'starts, it probably needs a rethink.'
             ]
-          }
-        }]
-      },
-      {
-        id: 'contact', type: 'folder', name: 'Contact', modified: '2026-12-08',
-        desc: 'Say hello — GitHub is the front door.',
-        children: [{
-          id: 'contact-txt', type: 'doc', name: 'contact.txt', size: '0.7 KB', modified: '2026-12-08',
-          doc: {
-            lines: [
-              '# CONTACT.TXT',
-              '──────────────────────────────────────',
-              '> The fastest way to reach me is GitHub.',
-              '',
-              'GITHUB      github.com/tm828',
-              'LIVE APPS   tm828.github.io/gridlock',
-              '            gam-bit.pages.dev',
-              '            atlas-4p6.pages.dev',
-              '',
-              '──────────────────────────────────────',
-              'Open to collaboration, feedback, bug reports,',
-              'and recommendations for very good puzzles.'
-            ],
-            cta: { label: 'Open GitHub', href: 'https://github.com/tm828' }
           }
         }]
       }
@@ -365,7 +327,7 @@
   function emptyHTML(query) {
     return '<div class="empty">' + SEARCH_ICON +
       '<h3>Nothing matches “' + esc(query) + '”</h3>' +
-      '<p>No files, folders or tags in this portfolio match that. Try “chess”, “maze” or “geography”.</p>' +
+      '<p>No files, folders or tags in this portfolio match that. Try “chess”, “maze”, “geography” or “dominion”.</p>' +
       '<button type="button" data-act="clear-search">Clear search</button></div>';
   }
 
@@ -851,4 +813,12 @@
   setSidebar(window.innerWidth > 760);
   tick();
   setInterval(tick, 20000);
+
+  var appCount = Object.keys(APPS).length;
+  var docCount = 0;
+  Object.keys(INDEX).forEach(function (id) { if (INDEX[id].type === 'doc') docCount++; });
+  var liveCount = $('#liveCount');
+  var driveNote = $('#driveNote');
+  if (liveCount) liveCount.textContent = appCount + ' apps live';
+  if (driveNote) driveNote.textContent = '38% full · ' + appCount + ' apps, ' + docCount + ' doc' + (docCount === 1 ? '' : 's');
 })();
