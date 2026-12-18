@@ -1,5 +1,7 @@
 # Portfolio — File Explorer
 
+**Live:** https://tm828.github.io/portfolio/
+
 A personal portfolio that behaves like a desktop file explorer: folder tree, breadcrumbs, icon and details views, search, right-click menu and preview windows.
 
 Built with plain HTML, CSS and JavaScript — no build step, no dependencies. Fonts are self-hosted, so it works offline.
